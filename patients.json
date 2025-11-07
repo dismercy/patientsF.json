@@ -1,0 +1,23 @@
+[
+  {
+    "id": "p001",
+    "name": "Alice Johnson",
+    "history": "Diabetes Type II, Hypertension",
+    "notes": "Prescribed Metformin 500mg daily. Blood pressure stable.",
+    "prescriptions": ["Metformin", "Lisinopril"]
+  },
+  {
+    "id": "p002",
+    "name": "Brian Smith",
+    "history": "Asthma, Seasonal Allergies",
+    "notes": "Recommended inhaler use twice daily. Allergy symptoms mild.",
+    "prescriptions": ["Albuterol", "Cetirizine"]
+  },
+  {
+    "id": "p003",
+    "name": "Carla Reyes",
+    "history": "Post-surgery recovery (knee replacement)",
+    "notes": "Physical therapy ongoing. Pain management with Ibuprofen.",
+    "prescriptions": ["Ibuprofen", "Omeprazole"]
+  }
+]
